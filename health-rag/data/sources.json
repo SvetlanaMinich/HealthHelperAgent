@@ -1,0 +1,264 @@
+[
+  {
+    "id": "pso-2026",
+    "topic": "vaccination",
+    "publisher": "GIS",
+    "url": "https://dziennikmz.mz.gov.pl/DUM_MZ/2025/85/akt.pdf",
+    "valid_from": "2026-01-01",
+    "valid_to": "2026-12-31"
+  },
+  {
+    "id": "pso-2027",
+    "topic": "vaccination",
+    "publisher": "GIS",
+    "url": "https://dziennikmz.mz.gov.pl/DUM_MZ/2026/77/akt.pdf",
+    "valid_from": "2027-01-01",
+    "valid_to": "2027-12-31"
+  },
+  {
+    "id": "gis-recommended",
+    "topic": "vaccination",
+    "publisher": "GIS",
+    "url": "https://www.gov.pl/web/gis/szczepienia-zalecane"
+  },
+  {
+    "id": "gis-seniors",
+    "topic": "vaccination",
+    "publisher": "GIS",
+    "url": "https://www.gov.pl/web/gis/szczepienia-dla-osob-starszych"
+  },
+  {
+    "id": "kalendarze-szczepien-dla-doroslych",
+    "topic": "vaccination",
+    "publisher": "pacjent.gov.pl",
+    "url": "https://pacjent.gov.pl/aktualnosc/kalendarze-szczepien-dla-doroslych"
+  },
+  {
+    "id": "kalendarz-szczepien-na-kazdym-etapie-zycia",
+    "topic": "vaccination",
+    "publisher": "pacjent.gov.pl",
+    "url": "https://pacjent.gov.pl/aktualnosc/kalendarz-szczepien-na-kazdym-etapie-zycia"
+  },
+  {
+    "id": "po-co-doroslym-szczepienia",
+    "topic": "vaccination",
+    "publisher": "pacjent.gov.pl",
+    "url": "https://pacjent.gov.pl/aktualnosc/po-co-doroslym-szczepienia"
+  },
+  {
+    "id": "polpasiec-zapobiegaj-powiklaniom",
+    "topic": "vaccination",
+    "publisher": "pacjent.gov.pl",
+    "url": "https://pacjent.gov.pl/aktualnosc/polpasiec-zapobiegaj-powiklaniom"
+  },
+  {
+    "id": "krztusiec-dlaczego-jest-grozny",
+    "topic": "vaccination",
+    "publisher": "pacjent.gov.pl",
+    "url": "https://pacjent.gov.pl/aktualnosc/krztusiec-dlaczego-jest-grozny"
+  },
+  {
+    "id": "zaszczep-sie-przeciw-kleszczowemu-zapaleniu-mozgu",
+    "topic": "vaccination",
+    "publisher": "pacjent.gov.pl",
+    "url": "https://pacjent.gov.pl/aktualnosc/zaszczep-sie-przeciw-kleszczowemu-zapaleniu-mozgu"
+  },
+  {
+    "id": "czym-sa-niepozadane-odczyny-poszczepienne-nop",
+    "topic": "vaccination",
+    "publisher": "pacjent.gov.pl",
+    "url": "https://pacjent.gov.pl/aktualnosc/czym-sa-niepozadane-odczyny-poszczepienne-nop"
+  },
+  {
+    "id": "zaszczep-sie-w-aptece",
+    "topic": "vaccination",
+    "publisher": "pacjent.gov.pl",
+    "url": "https://pacjent.gov.pl/aktualnosc/zaszczep-sie-w-aptece"
+  },
+  {
+    "id": "program-moje-zdrowie",
+    "topic": "checkup",
+    "publisher": "pacjent.gov.pl",
+    "url": "https://pacjent.gov.pl/program-moje-zdrowie"
+  },
+  {
+    "id": "profilaktyka-raka-piersi",
+    "topic": "checkup",
+    "publisher": "pacjent.gov.pl",
+    "url": "https://pacjent.gov.pl/program-profilaktyczny/profilaktyka-raka-piersi"
+  },
+  {
+    "id": "profilaktyka-raka-szyjki-macicy",
+    "topic": "checkup",
+    "publisher": "pacjent.gov.pl",
+    "url": "https://pacjent.gov.pl/program-profilaktyczny/profilaktyka-raka-szyjki-macicy"
+  },
+  {
+    "id": "kolonoskopia-badanie-ktore-ratuje-zycie",
+    "topic": "checkup",
+    "publisher": "pacjent.gov.pl",
+    "url": "https://pacjent.gov.pl/program-profilaktyczny/kolonoskopia-badanie-ktore-ratuje-zycie"
+  },
+  {
+    "id": "profilaktyka-chorob-ukladu-krazenia-chuk",
+    "topic": "checkup",
+    "publisher": "pacjent.gov.pl",
+    "url": "https://pacjent.gov.pl/program-profilaktyczny/profilaktyka-chorob-ukladu-krazenia-chuk"
+  },
+  {
+    "id": "program-profilaktyki-raka-pluca",
+    "topic": "checkup",
+    "publisher": "pacjent.gov.pl",
+    "url": "https://pacjent.gov.pl/program-profilaktyczny/program-profilaktyki-raka-pluca"
+  },
+  {
+    "id": "profilaktyka-w-kazdym-wieku",
+    "topic": "checkup",
+    "publisher": "pacjent.gov.pl",
+    "url": "https://pacjent.gov.pl/zapobiegaj/profilaktyka-w-kazdym-wieku"
+  },
+  {
+    "id": "jakie-badania-moze-zlecic-lekarz-poz",
+    "topic": "checkup",
+    "publisher": "pacjent.gov.pl",
+    "url": "https://pacjent.gov.pl/jakie-badania-moze-zlecic-lekarz-poz"
+  },
+  {
+    "id": "badaj-poziom-cholesterolu",
+    "topic": "checkup",
+    "publisher": "pacjent.gov.pl",
+    "url": "https://pacjent.gov.pl/aktualnosc/badaj-poziom-cholesterolu"
+  },
+  {
+    "id": "nfz-screening-programs",
+    "topic": "checkup",
+    "publisher": "NFZ",
+    "url": "https://www.nfz.gov.pl/dla-pacjenta/programy-profilaktyczne/"
+  },
+  {
+    "id": "nfz-colorectal",
+    "topic": "checkup",
+    "publisher": "NFZ",
+    "url": "https://www.nfz.gov.pl/dla-pacjenta/programy-profilaktyczne/program-badan-przesiewowych-raka-jelita-grubego/"
+  },
+  {
+    "id": "przeziebienie-grypa-czy-covid-19-jak-rozpoznac",
+    "topic": "symptoms",
+    "publisher": "pacjent.gov.pl",
+    "url": "https://pacjent.gov.pl/aktualnosc/przeziebienie-grypa-czy-covid-19-jak-rozpoznac"
+  },
+  {
+    "id": "grypa-chron-sie-przed-powiklaniami",
+    "topic": "symptoms",
+    "publisher": "pacjent.gov.pl",
+    "url": "https://pacjent.gov.pl/zapobiegaj/grypa-chron-sie-przed-powiklaniami"
+  },
+  {
+    "id": "zatrucie-pokarmowe-co-warto-wiedziec",
+    "topic": "symptoms",
+    "publisher": "pacjent.gov.pl",
+    "url": "https://pacjent.gov.pl/aktualnosc/zatrucie-pokarmowe-co-warto-wiedziec"
+  },
+  {
+    "id": "oparzenia-i-przegrzanie-organizmu",
+    "topic": "symptoms",
+    "publisher": "pacjent.gov.pl",
+    "url": "https://pacjent.gov.pl/aktualnosc/oparzenia-i-przegrzanie-organizmu"
+  },
+  {
+    "id": "gdy-ukasi-cie-kleszcz",
+    "topic": "symptoms",
+    "publisher": "pacjent.gov.pl",
+    "url": "https://pacjent.gov.pl/aktualnosc/gdy-ukasi-cie-kleszcz"
+  },
+  {
+    "id": "choroby-tarczycy-jak-je-rozpoznac",
+    "topic": "symptoms",
+    "publisher": "pacjent.gov.pl",
+    "url": "https://pacjent.gov.pl/aktualnosc/choroby-tarczycy-jak-je-rozpoznac"
+  },
+  {
+    "id": "alergia-i-astma-nie-lekcewaz-objawow",
+    "topic": "symptoms",
+    "publisher": "pacjent.gov.pl",
+    "url": "https://pacjent.gov.pl/aktualnosc/alergia-i-astma-nie-lekcewaz-objawow"
+  },
+  {
+    "id": "nadcisnienie-tetnicze-nie-boli-badaj-sie-regularnie",
+    "topic": "symptoms",
+    "publisher": "pacjent.gov.pl",
+    "url": "https://pacjent.gov.pl/aktualnosc/nadcisnienie-tetnicze-nie-boli-badaj-sie-regularnie"
+  },
+  {
+    "id": "zespol-jelita-drazliwego",
+    "topic": "symptoms",
+    "publisher": "pacjent.gov.pl",
+    "url": "https://pacjent.gov.pl/aktualnosc/zespol-jelita-drazliwego"
+  },
+  {
+    "id": "kamica-pecherzyka-zolciowego-jak-jej-uniknac",
+    "topic": "symptoms",
+    "publisher": "pacjent.gov.pl",
+    "url": "https://pacjent.gov.pl/aktualnosc/kamica-pecherzyka-zolciowego-jak-jej-uniknac"
+  },
+  {
+    "id": "jak-dbac-o-dobry-sen",
+    "topic": "symptoms",
+    "publisher": "pacjent.gov.pl",
+    "url": "https://pacjent.gov.pl/aktualnosc/jak-dbac-o-dobry-sen"
+  },
+  {
+    "id": "kiedy-leki-szkodza",
+    "topic": "medicines",
+    "publisher": "pacjent.gov.pl",
+    "url": "https://pacjent.gov.pl/zapobiegaj/kiedy-leki-szkodza"
+  },
+  {
+    "id": "kiedy-antybiotyk-nie-leczy",
+    "topic": "medicines",
+    "publisher": "pacjent.gov.pl",
+    "url": "https://pacjent.gov.pl/aktualnosc/kiedy-antybiotyk-nie-leczy"
+  },
+  {
+    "id": "swiatlo-sloneczne-i-witamina-d",
+    "topic": "medicines",
+    "publisher": "pacjent.gov.pl",
+    "url": "https://pacjent.gov.pl/aktualnosc/swiatlo-sloneczne-i-witamina-d"
+  },
+  {
+    "id": "zelazo-dlaczego-jest-nam-potrzebne",
+    "topic": "medicines",
+    "publisher": "pacjent.gov.pl",
+    "url": "https://pacjent.gov.pl/aktualnosc/zelazo-dlaczego-jest-nam-potrzebne"
+  },
+  {
+    "id": "kiedy-wezwac-karetke",
+    "topic": "emergency",
+    "publisher": "pacjent.gov.pl",
+    "url": "https://pacjent.gov.pl/aktualnosc/kiedy-wezwac-karetke"
+  },
+  {
+    "id": "pogotowie-i-numer-alarmowy",
+    "topic": "emergency",
+    "publisher": "pacjent.gov.pl",
+    "url": "https://pacjent.gov.pl/pogotowie-i-numer-alarmowy"
+  },
+  {
+    "id": "niespodziewany-udar",
+    "topic": "emergency",
+    "publisher": "pacjent.gov.pl",
+    "url": "https://pacjent.gov.pl/zapobiegaj/niespodziewany-udar"
+  },
+  {
+    "id": "nocna-i-swiateczna-opieka-zdrowotna",
+    "topic": "emergency",
+    "publisher": "pacjent.gov.pl",
+    "url": "https://pacjent.gov.pl/nocna-i-swiateczna-opieka-zdrowotna"
+  },
+  {
+    "id": "nfz-when-er",
+    "topic": "emergency",
+    "publisher": "NFZ",
+    "url": "https://www.nfz.gov.pl/aktualnosci/aktualnosci-centrali/poradnik-pacjenta-kiedy-zglosic-sie-do-szpitalnego-oddzialu-ratunkowego,8526.html"
+  }
+]
